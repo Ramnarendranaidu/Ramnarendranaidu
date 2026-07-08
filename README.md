@@ -57,7 +57,7 @@ My work sits at the intersection of **cloud infrastructure, identity, endpoint s
 
 | Repository | Description |
 |---|---|
-| [**azure-avd-enterprise-architecture**](../azure-avd-enterprise-architecture) | End-to-end AVD platform-as-code: host pools, Nerdio Manager, FSLogix profile containers, Conditional Access, and Tanium Cloud SCIM/RBAC — built with Terraform and deployed via GitLab CI/CD |
+| [**azure-avd-enterprise-architecture**](https://github.com/Ramnarendranaidu/azure-avd-enterprise-architecture) | End-to-end AVD platform-as-code: host pools, Nerdio Manager, FSLogix profile containers, Conditional Access, and Tanium Cloud SCIM/RBAC — built with Terraform and deployed via GitLab CI/CD |
 
 > Full architecture writeups, diagrams, and IaC modules live in the pinned repo above.
 
@@ -66,8 +66,8 @@ My work sits at the intersection of **cloud infrastructure, identity, endpoint s
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GH-USERNAME&show_icons=true&theme=default&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GH-USERNAME&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ramnarendranaidu&show_icons=true&theme=default&hide_border=true" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ramnarendranaidu&hide_border=true" height="165"/>
 </p>
 
 ---
@@ -75,6 +75,3 @@ My work sits at the intersection of **cloud infrastructure, identity, endpoint s
 ### 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramnarendra-naidu-gadi-sri-venkata-b1608190)
-
-<sub>Replace `YOUR-GH-USERNAME` and `YOUR-LINKEDIN-HANDLE` above before publishing.</sub>
-# Ramnarendranaidu
